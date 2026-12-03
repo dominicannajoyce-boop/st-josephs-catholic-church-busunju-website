@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Contact St. Joseph's Catholic Church Busunju and plan a visit."
+    />
+    <title>Contact | St. Joseph's Catholic Church Busunju</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark" aria-hidden="true">✦</span
+        ><span>St. Joseph's <b>Catholic Church Busunju</b></span></a
+      ><button
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="about.html">About</a
+        ><a href="ministries.html">Ministries</a
+        ><a aria-current="page" href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <p class="eyebrow">We would love to hear from you</p>
+        <h1>Let’s start<br /><em>a conversation.</em></h1>
+        <p>
+          Ask a question, request prayer or tell us you are planning to visit.
+        </p>
+      </section>
+      <section class="section-wrap contact-layout">
+        <div class="contact-info">
+          <p class="eyebrow">Come and say hello</p>
+          <h2>Your next step<br />starts here.</h2>
+          <div class="contact-detail">
+            <span>WORSHIP</span>
+            <strong>Mass schedule:</strong>
+            <b><small>7:00 AM - Luganda</small></b>
+            <b><small>9:00 AM - English</small></b>
+            <b><small>11:00 AM - English</small></b>
+            <b><small>1:00 PM - English</small></b>
+            <b><small>5:00 PM - English</small></b>
+          </div>
+          <div class="contact-detail">
+            <span>LOCATION</span><strong>Busunju, Uganda</strong>
+          </div>
+          <div class="contact-detail">
+            <span>PHONE / EMAIL</span><strong>info@stjosephchurch.com</strong>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <h2>Send us a message</h2>
+          <p>We’ll be glad to get back to you.</p>
+          <label for="name">Your name</label
+          ><input id="name" name="name" autocomplete="name" required /><label
+            for="email"
+            >Email address</label
+          ><input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+          /><label for="topic">What is this about?</label
+          ><select id="topic" name="topic">
+            <option>General enquiry</option>
+            <option>Planning a visit</option>
+            <option>Prayer request</option>
+            <option>Joining a ministry</option></select
+          ><label for="message">Your message</label
+          ><textarea id="message" name="message" rows="5" required></textarea
+          ><button class="button" type="submit">Send message</button>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="index.html"
+        ><span class="brand-mark" aria-hidden="true">✦</span
+        ><span>St. Joseph's <b>Catholic Church Busunju</b></span></a
+      >
+      <p>Rooted in Christ. United in faith. Serving in love.</p>
+      <div class="footer-bottom">
+        <span
+          >© <span class="year"></span> St. Joseph's Catholic Church
+          Busunju</span
+        >
+      </div>
+    </footer>
+  </body>
+</html>
